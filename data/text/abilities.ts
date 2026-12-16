@@ -1537,7 +1537,7 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	runaway: {
 		name: "Run Away",
-		shortDesc: "No competitive use.",
+		shortDesc: "This Pokemon cannot be trapped.",
 	},
 	sandforce: {
 		name: "Sand Force",
@@ -1799,7 +1799,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	stalwart: {
 		name: "Stalwart",
-		shortDesc: "This Pokemon's moves cannot be redirected to a different target by any effect.",
+		desc: "This Pokemon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
+		shortDesc: "This Pokemon's moves ignore substitutes and cannot be redirected by any effect.",
 	},
 	stamina: {
 		name: "Stamina",
@@ -2074,8 +2075,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	toxicboost: {
 		name: "Toxic Boost",
-		desc: "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 1.5.",
-		shortDesc: "While this Pokemon is poisoned, its physical attacks have 1.5x power.",
+		desc: "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 2.",
+		shortDesc: "While this Pokemon is poisoned, its physical attacks have 2x power.",
 	},
 	toxicchain: {
 		name: "Toxic Chain",
@@ -2172,10 +2173,7 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	unseenfist: {
 		name: "Unseen Fist",
-		shortDesc: "This Pokemon's contact moves ignore the target's protection, except Max Guard.",
-		champions: {
-			shortDesc: "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage.",
-		},
+		shortDesc: "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage.",
 	},
 	vesselofruin: {
 		name: "Vessel of Ruin",

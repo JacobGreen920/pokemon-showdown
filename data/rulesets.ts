@@ -1207,7 +1207,7 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 				'meteormash', 'motordrive', 'moxie', 'nastyplot', 'ominouswind', 'petayaberry', 'quiverdance', 'rage', 'rattled',
 				'rockpolish', 'salacberry', 'sapsipper', 'sharpen', 'shellsmash', 'shiftgear', 'silverwind', 'skullbash', 'speedboost',
 				'starfberry', 'steadfast', 'steelwing', 'stockpile', 'stormdrain', 'swordsdance', 'tailglow', 'weakarmor', 'withdraw',
-				'workup',
+				'workup', 'trailblaze', 'meteorbeam',
 			];
 			for (const set of team) {
 				const moves = set.moves.map(this.toID);

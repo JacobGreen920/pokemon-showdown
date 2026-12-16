@@ -8947,7 +8947,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		forme: "Mega",
 		types: ["Fire", "Steel"],
 		baseStats: { hp: 91, atk: 120, def: 106, spa: 175, spd: 141, spe: 67 },
-		abilities: { 0: "Flash Fire", H: "Flame Body" },
+		abilities: { 0: "Water Compaction" },
 		heightm: 2.8,
 		weightkg: 570,
 		color: "Brown",
