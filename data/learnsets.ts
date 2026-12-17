@@ -8553,6 +8553,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			phantomforce: ["9M"],
 			poisonjab: ["9M"],
 			protect: ["9M"],
+			psychup: ["9M"], //new move
 			ragefist: ["9L35"],
 			raindance: ["9M"],
 			rest: ["9M"],
@@ -20444,6 +20445,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			mudslap: ["9M", "7V", "4T", "3T"],
 			naturalgift: ["4M"],
 			payday: ["8M", "8V"],
+			playrough: ["9M"], //new move
 			protect: ["9M", "8M", "8V", "7M", "7V", "6M", "5M", "4M", "3M"],
 			quickattack: ["9L10", "8L10", "8V", "7L13", "7V", "6L13", "5L13", "4L22", "3L23"],
 			rage: ["7V"],
@@ -20548,6 +20550,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			naturalgift: ["4M"],
 			payday: ["8M", "8V"],
 			pinmissile: ["9L35", "8M", "8L35", "8V", "7L25", "7V", "6L25", "5L25", "4L36", "3L36"],
+			playrough: ["9M"], //new move
 			protect: ["9M", "8M", "8V", "7M", "7V", "6M", "5M", "4M", "3M"],
 			quickattack: ["9L10", "8L10", "8V", "7L13", "7V", "6L13", "5L13", "4L22", "3L23"],
 			rage: ["7V"],
@@ -20657,6 +20660,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			naturalgift: ["4M"],
 			overheat: ["9M", "8M", "7M", "6M", "5M", "4M", "3M"],
 			payday: ["8M", "8V"],
+			playrough: ["9M"], //new move
 			protect: ["9M", "8M", "8V", "7M", "7V", "6M", "5M", "4M", "3M"],
 			quickattack: ["9L10", "8L10", "8V", "7L13", "7V", "7S2", "6L13", "5L13", "4L22", "3L23"],
 			rage: ["7V"],
@@ -20766,6 +20770,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			naturalgift: ["4M"],
 			nightmare: ["7V", "3T"],
 			payday: ["8M"],
+			playrough: ["9M"], //new move
 			powergem: ["9M"],
 			powerswap: ["9L35", "8M", "8L35", "7L45", "6L45", "5L45", "4L78"],
 			protect: ["9M", "8M", "7M", "7V", "6M", "5M", "4M", "3M"],
@@ -20877,6 +20882,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			nightmare: ["7V", "3T"],
 			payback: ["8M", "7M", "6M", "5M", "4M"],
 			payday: ["8M"],
+			playrough: ["9M"], //new move
 			protect: ["9M", "8M", "7M", "7V", "7S3", "6M", "5M", "4M", "3M"],
 			psychic: ["9M", "8M", "7M", "7V", "6M", "5M", "4M", "3M"],
 			psychup: ["9M", "7M", "7V", "6M", "5M", "4M", "3T"],
@@ -20984,6 +20990,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			naturalgift: ["4M"],
 			naturepower: ["7M", "6M"],
 			payday: ["8M"],
+			playrough: ["9M"], //new move
 			protect: ["9M", "8M", "7M", "6M", "5M", "4M"],
 			quickattack: ["9L10", "8L10", "7L13", "6L13", "5L13", "4L22"],
 			raindance: ["9M", "8M", "7M", "6M", "5M", "4M"],
@@ -21085,6 +21092,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			mudslap: ["9M", "4T"],
 			naturalgift: ["4M"],
 			payday: ["8M"],
+			playrough: ["9M"], //new move
 			protect: ["9M", "8M", "7M", "6M", "5M", "4M"],
 			quickattack: ["9L10", "8L10", "7L13", "6L13", "5L13", "4L22"],
 			raindance: ["9M", "8M", "7M", "6M", "5M", "4M"],
@@ -54957,6 +54965,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			scald: ["9M", "7M", "6M", "5M"],
 			scaryface: ["9M"],
 			secretpower: ["6M"],
+			slackoff: ["9M"], //new move
 			sleeptalk: ["9M", "7M", "6M", "5T"],
 			smackdown: ["9M", "7M", "6M", "5M"],
 			smog: ["9L20", "7L20", "6L20", "5L20"],
