@@ -15734,7 +15734,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Fire"],
 		genderRatio: { M: 0.875, F: 0.125 },
 		baseStats: { hp: 80, atk: 116, def: 75, spa: 65, spd: 75, spe: 119 },
-		abilities: { 0: "Blaze", H: "Libero" },
+		abilities: { 0: "Blaze" },
 		heightm: 1.4,
 		weightkg: 33,
 		color: "White",

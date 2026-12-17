@@ -8,12 +8,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	venusaur: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	venusaurmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	venusaurgmax: {
 		isNonstandard: "Past",
@@ -38,7 +38,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	charizardmegay: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "14",
+		natDexTier: "15",
 	},
 	charizardgmax: {
 		isNonstandard: "Past",
@@ -59,7 +59,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	blastoisemega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "9",
+		natDexTier: "6",
 	},
 	blastoisegmax: {
 		isNonstandard: "Past",
@@ -122,7 +122,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	pidgeotmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "10",
+		natDexTier: "12",
 	},
 	rattata: {
 		isNonstandard: "Past",
@@ -253,17 +253,17 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	raichu: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "3",
 	},
 	raichualola: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "3",
 	},
 	raichumegax: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "12",
+		natDexTier: "9",
 	},
 	raichumegay: {
 		isNonstandard: "Future",
@@ -299,7 +299,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	nidoqueen: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "13",
+		natDexTier: "12",
 	},
 	nidoranm: {
 		isNonstandard: "Past",
@@ -314,7 +314,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	nidoking: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "14",
+		natDexTier: "13",
 	},
 	cleffa: {
 		tier: "LC",
@@ -351,7 +351,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	ninetalesalola: {
 		tier: "PU",
 		doublesTier: "DOU",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	igglybuff: {
 		tier: "LC",
@@ -378,7 +378,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	crobat: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	oddish: {
 		tier: "LC",
@@ -413,7 +413,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	venomoth: {
 		tier: "ZUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	diglett: {
 		tier: "NFE",
@@ -456,7 +456,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	persianalola: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "8",
 	},
 	perrserker: {
 		tier: "ZU",
@@ -488,7 +488,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	arcanine: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	arcaninehisui: {
 		tier: "UU",
@@ -510,7 +510,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	politoed: {
 		tier: "RU",
 		doublesTier: "DUU",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	abra: {
 		isNonstandard: "Past",
@@ -574,7 +574,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	tentacruel: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	geodude: {
 		tier: "LC",
@@ -598,7 +598,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	golemalola: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	ponyta: {
 		isNonstandard: "Past",
@@ -613,12 +613,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	rapidash: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	rapidashgalar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	slowpoke: {
 		tier: "LC",
@@ -634,7 +634,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	slowbromega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "13",
+		natDexTier: "9",
 	},
 	slowbrogalar: {
 		tier: "PU",
@@ -677,7 +677,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	sirfetchd: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	doduo: {
 		tier: "LC",
@@ -685,7 +685,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	dodrio: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	seel: {
 		tier: "LC",
@@ -705,7 +705,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	muk: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	mukalola: {
 		tier: "RU",
@@ -725,12 +725,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	haunter: {
 		tier: "NFE",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	gengar: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "12",
 	},
 	gengarmega: {
 		isNonstandard: "Past",
@@ -772,7 +772,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	kingler: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	kinglergmax: {
 		isNonstandard: "Past",
@@ -795,7 +795,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	electrodehisui: {
 		tier: "ZUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "6",
 	},
 	exeggcute: {
 		tier: "LC",
@@ -855,7 +855,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	lickilicky: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	koffing: {
 		tier: "LC",
@@ -895,17 +895,17 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	blissey: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "9",
 	},
 	tangela: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	tangrowth: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	kangaskhan: {
 		isNonstandard: "Past",
@@ -915,7 +915,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	kangaskhanmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "9",
+		natDexTier: "7",
 	},
 	horsea: {
 		tier: "LC",
@@ -927,7 +927,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	kingdra: {
 		tier: "ZUBL",
 		doublesTier: "DUU",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	goldeen: {
 		isNonstandard: "Past",
@@ -962,12 +962,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	mrmime: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	mrmimegalar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	mrrime: {
 		isNonstandard: "Past",
@@ -987,7 +987,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	scizormega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "19",
+		natDexTier: "18",
 	},
 	kleavor: {
 		tier: "RU",
@@ -1014,7 +1014,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	electivire: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	magby: {
 		tier: "NFE",
@@ -1026,7 +1026,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	magmortar: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	pinsir: {
 		isNonstandard: "Past",
@@ -1036,7 +1036,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	pinsirmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "9",
+		natDexTier: "10",
 	},
 	tauros: {
 		tier: "ZU",
@@ -1051,7 +1051,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	taurospaldeablaze: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "9",
 	},
 	taurospaldeaaqua: {
 		tier: "NU",
@@ -1064,12 +1064,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	gyarados: {
 		tier: "RUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	gyaradosmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	lapras: {
 		tier: "ZU",
@@ -1114,7 +1114,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	espeon: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	umbreon: {
 		tier: "RU",
@@ -1168,7 +1168,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	kabutops: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	aerodactyl: {
 		isNonstandard: "Past",
@@ -1182,7 +1182,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	munchlax: {
 		tier: "LC",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	snorlax: {
 		tier: "PU",
@@ -1201,7 +1201,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	articunogalar: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	zapdos: {
 		tier: "OU",
@@ -1211,7 +1211,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	zapdosgalar: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "13",
+		natDexTier: "12",
 	},
 	moltres: {
 		tier: "OU",
@@ -1221,7 +1221,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	moltresgalar: {
 		tier: "UUBL",
 		doublesTier: "DUU",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	dratini: {
 		tier: "LC",
@@ -1275,7 +1275,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	meganiummega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "10",
+		natDexTier: "13",
 	},
 	cyndaquil: {
 		tier: "LC",
@@ -1292,7 +1292,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	typhlosionhisui: {
 		tier: "PU",
 		doublesTier: "DUU",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	totodile: {
 		tier: "LC",
@@ -1304,12 +1304,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	feraligatr: {
 		tier: "NUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	feraligatrmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "12",
+		natDexTier: "10",
 	},
 	sentret: {
 		tier: "LC",
@@ -1352,7 +1352,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	lanturn: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	togepi: {
 		isNonstandard: "Past",
@@ -1449,7 +1449,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	yanmega: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	wooper: {
 		tier: "LC",
@@ -1460,7 +1460,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	quagsire: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	murkrow: {
 		tier: "NFE",
@@ -1474,7 +1474,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	misdreavus: {
 		tier: "NFE",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	mismagius: {
 		tier: "PU",
@@ -1494,7 +1494,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	wobbuffet: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "1",
+		natDexTier: "2",
 	},
 	girafarig: {
 		tier: "2",
@@ -1502,7 +1502,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	farigiraf: {
 		tier: "ZU",
 		doublesTier: "DOU",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	pineco: {
 		tier: "1",
@@ -1524,7 +1524,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	gligar: {
 		tier: "NU",
 		doublesTier: "NFE",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	gliscor: {
 		tier: "OU",
@@ -1542,7 +1542,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	qwilfish: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	qwilfishhisui: {
 		tier: "PU",
@@ -1552,12 +1552,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	overqwil: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	shuckle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	heracross: {
 		tier: "PU",
@@ -1567,7 +1567,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	heracrossmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "13",
+		natDexTier: "12",
 	},
 	sneasel: {
 		tier: "NFE",
@@ -1581,7 +1581,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	weavile: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "14",
+		natDexTier: "15",
 	},
 	sneasler: {
 		tier: "Uber",
@@ -1593,7 +1593,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	ursaring: {
 		tier: "NFE",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	ursaluna: {
 		tier: "UUBL",
@@ -1623,7 +1623,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	mamoswine: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "9",
 	},
 	corsola: {
 		isNonstandard: "Past",
@@ -1638,7 +1638,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cursola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	remoraid: {
 		isNonstandard: "Past",
@@ -1673,7 +1673,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	skarmorymega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "11",
+		natDexTier: "12",
 	},
 	houndour: {
 		tier: "LC",
@@ -1686,7 +1686,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	houndoommega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	phanpy: {
 		tier: "LC",
@@ -1708,12 +1708,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	smeargle: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	miltank: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "8",
+		natDexTier: "6",
 	},
 	raikou: {
 		tier: "NU",
@@ -1745,7 +1745,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	tyranitarmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	lugia: {
 		tier: "Uber",
@@ -1844,7 +1844,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	obstagoon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	wurmple: {
 		isNonstandard: "Past",
@@ -1909,7 +1909,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	pelipper: {
 		tier: "UUBL",
 		doublesTier: "DOU",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	ralts: {
 		tier: "LC",
@@ -1920,7 +1920,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	gardevoir: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "8",
 	},
 	gardevoirmega: {
 		isNonstandard: "Past",
@@ -1930,7 +1930,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	gallade: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	gallademega: {
 		isNonstandard: "Past",
@@ -1943,7 +1943,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	masquerain: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	shroomish: {
 		tier: "LC",
@@ -1951,7 +1951,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	breloom: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	slakoth: {
 		tier: "LC",
@@ -1978,7 +1978,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	shedinja: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "2",
+		natDexTier: "4",
 	},
 	whismur: {
 		isNonstandard: "Past",
@@ -2001,7 +2001,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	hariyama: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	nosepass: {
 		tier: "LC",
@@ -2025,12 +2025,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	sableye: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "6",
 	},
 	sableyemega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	mawile: {
 		isNonstandard: "Past",
@@ -2060,7 +2060,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	aggronmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "8",
+		natDexTier: "6",
 	},
 	meditite: {
 		tier: "NFE",
@@ -2069,7 +2069,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	medicham: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	medichammega: {
 		isNonstandard: "Past",
@@ -2124,7 +2124,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	roserade: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	gulpin: {
 		tier: "LC",
@@ -2132,7 +2132,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	swalot: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	carvanha: {
 		isNonstandard: "Past",
@@ -2222,12 +2222,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	altariamega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	zangoose: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "12",
 	},
 	seviper: {
 		tier: "ZU",
@@ -2258,7 +2258,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	crawdaunt: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	baltoy: {
 		isNonstandard: "Past",
@@ -2268,7 +2268,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	claydol: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	lileep: {
 		isNonstandard: "Past",
@@ -2328,7 +2328,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	banettemega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "1",
+		natDexTier: "2",
 	},
 	duskull: {
 		tier: "LC",
@@ -2358,7 +2358,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	chimechomega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "9",
+		natDexTier: "10",
 	},
 	absol: {
 		isNonstandard: "Past",
@@ -2368,7 +2368,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	absolmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	absolmegaz: {
 		isNonstandard: "Future",
@@ -2396,7 +2396,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	froslassmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "12",
+		natDexTier: "13",
 	},
 	spheal: {
 		isNonstandard: "Past",
@@ -2572,7 +2572,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	torterra: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	chimchar: {
 		tier: "LC",
@@ -2649,7 +2649,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	rampardos: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	shieldon: {
 		tier: "LC",
@@ -2703,7 +2703,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	floatzel: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	cherubi: {
 		isNonstandard: "Past",
@@ -2724,7 +2724,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	gastrodon: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	drifloon: {
 		tier: "LC",
@@ -2733,7 +2733,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	drifblim: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	buneary: {
 		isNonstandard: "Past",
@@ -2766,7 +2766,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	skuntank: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "6",
 	},
 	bronzor: {
 		tier: "LC",
@@ -2815,7 +2815,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	lucario: {
 		tier: "NUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	lucariomega: {
 		isNonstandard: "Past",
@@ -2844,7 +2844,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	drapion: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	croagunk: {
 		tier: "LC",
@@ -2909,7 +2909,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	rotommow: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	uxie: {
 		tier: "NU",
@@ -2919,7 +2919,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	mesprit: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "11",
 	},
 	azelf: {
 		tier: "NUBL",
@@ -2974,7 +2974,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cresselia: {
 		tier: "NUBL",
 		doublesTier: "DOU",
-		natDexTier: "10",
+		natDexTier: "11",
 	},
 	phione: {
 		tier: "ZU",
@@ -3043,7 +3043,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	emboarmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	oshawott: {
 		tier: "LC",
@@ -3134,7 +3134,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	musharna: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	pidove: {
 		isNonstandard: "Past",
@@ -3195,12 +3195,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	excadrillmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "16",
+		natDexTier: "14",
 	},
 	audino: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	audinomega: {
 		isNonstandard: "Past",
@@ -3255,7 +3255,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	leavanny: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	venipede: {
 		isNonstandard: "Past",
@@ -3265,7 +3265,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	whirlipede: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	scolipede: {
 		isNonstandard: "Past",
@@ -3275,7 +3275,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	scolipedemega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "7",
+		natDexTier: "11",
 	},
 	cottonee: {
 		tier: "LC",
@@ -3323,7 +3323,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	krookodile: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "12",
+		natDexTier: "10",
 	},
 	darumaka: {
 		isNonstandard: "Past",
@@ -3378,7 +3378,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	scraftymega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "4",
+		natDexTier: "7",
 	},
 	sigilyph: {
 		isNonstandard: "Past",
@@ -3398,7 +3398,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cofagrigus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	runerigus: {
 		isNonstandard: "Past",
@@ -3462,7 +3462,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cinccino: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "7",
 	},
 	gothita: {
 		tier: "LC",
@@ -3485,7 +3485,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	reuniclus: {
 		tier: "NUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	ducklett: {
 		tier: "LC",
@@ -3531,7 +3531,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	escavalier: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "7",
+		natDexTier: "5",
 	},
 	foongus: {
 		tier: "LC",
@@ -3554,7 +3554,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	alomomola: {
 		tier: "OU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "11",
 	},
 	joltik: {
 		tier: "LC",
@@ -3563,12 +3563,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	galvantula: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	ferroseed: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	ferrothorn: {
 		isNonstandard: "Past",
@@ -3600,12 +3600,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	eelektross: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	eelektrossmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	elgyem: {
 		isNonstandard: "Past",
@@ -3626,12 +3626,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	chandelure: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	chandeluremega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "10",
+		natDexTier: "8",
 	},
 	axew: {
 		tier: "LC",
@@ -3671,7 +3671,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	stunfisk: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	stunfiskgalar: {
 		isNonstandard: "Past",
@@ -3684,7 +3684,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	mienshao: {
 		tier: "RUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "12",
 	},
 	druddigon: {
 		isNonstandard: "Past",
@@ -3697,12 +3697,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	golurk: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "7",
 	},
 	golurkmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	pawniard: {
 		tier: "LC",
@@ -3715,7 +3715,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	bouffalant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	rufflet: {
 		tier: "NFE",
@@ -3724,12 +3724,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	braviary: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	braviaryhisui: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	vullaby: {
 		tier: "LC",
@@ -3748,7 +3748,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	durant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	deino: {
 		tier: "LC",
@@ -3760,7 +3760,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	hydreigon: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "15",
+		natDexTier: "14",
 	},
 	larvesta: {
 		tier: "LC",
@@ -3773,7 +3773,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cobalion: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	terrakion: {
 		tier: "RU",
@@ -3788,7 +3788,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	tornadus: {
 		tier: "NU",
 		doublesTier: "DOU",
-		natDexTier: "9",
+		natDexTier: "10",
 	},
 	tornadustherian: {
 		tier: "OU",
@@ -3818,7 +3818,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	landorus: {
 		tier: "Uber",
 		doublesTier: "DOU",
-		natDexTier: "19",
+		natDexTier: "Uber",
 	},
 	landorustherian: {
 		tier: "OU",
@@ -3902,7 +3902,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	delphox: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	delphoxmega: {
 		isNonstandard: "Future",
@@ -3938,7 +3938,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	diggersby: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	fletchling: {
 		tier: "LC",
@@ -3950,7 +3950,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	talonflame: {
 		tier: "RU",
 		doublesTier: "DUU",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	scatterbug: {
 		tier: "LC",
@@ -3974,7 +3974,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	pyroarmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "9",
+		natDexTier: "13",
 	},
 	flabebe: {
 		tier: "LC",
@@ -3985,7 +3985,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	floetteeternal: {
 		isNonstandard: "Past",
-		tier: "8",
+		tier: "9",
 	},
 	floettemega: {
 		isNonstandard: "Future",
@@ -3995,7 +3995,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	florges: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	skiddo: {
 		tier: "LC",
@@ -4031,12 +4031,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	meowsticmmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "6",
+		natDexTier: "7",
 	},
 	meowsticfmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "6",
+		natDexTier: "7",
 	},
 	honedge: {
 		isNonstandard: "Past",
@@ -4087,7 +4087,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	malamarmega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "3",
+		natDexTier: "1",
 	},
 	binacle: {
 		isNonstandard: "Past",
@@ -4102,7 +4102,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	barbaraclemega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "10",
+		natDexTier: "12",
 	},
 	skrelp: {
 		tier: "LC",
@@ -4110,12 +4110,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	dragalge: {
 		tier: "PUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "6",
 	},
 	dragalgemega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "13",
+		natDexTier: "15",
 	},
 	clauncher: {
 		tier: "LC",
@@ -4133,7 +4133,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	heliolisk: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	tyrunt: {
 		isNonstandard: "Past",
@@ -4143,7 +4143,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	tyrantrum: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "7",
+		natDexTier: "5",
 	},
 	amaura: {
 		isNonstandard: "Past",
@@ -4153,7 +4153,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	aurorus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	hawlucha: {
 		tier: "RUBL",
@@ -4163,7 +4163,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	hawluchamega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "11",
+		natDexTier: "15",
 	},
 	dedenne: {
 		tier: "ZU",
@@ -4173,7 +4173,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	carbink: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	goomy: {
 		tier: "LC",
@@ -4207,7 +4207,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	trevenant: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	pumpkaboo: {
 		isNonstandard: "Past",
@@ -4256,7 +4256,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	noivern: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	xerneas: {
 		isNonstandard: "Past",
@@ -4280,7 +4280,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	zygarde10: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "8",
+		natDexTier: "9",
 	},
 	zygardecomplete: {
 		isNonstandard: "Past",
@@ -4295,7 +4295,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	diancie: {
 		tier: "RU",
 		doublesTier: "DOU",
-		natDexTier: "10",
+		natDexTier: "11",
 	},
 	dianciemega: {
 		isNonstandard: "Past",
@@ -4326,7 +4326,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	decidueye: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	decidueyehisui: {
 		tier: "PU",
@@ -4343,7 +4343,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	incineroar: {
 		tier: "NU",
 		doublesTier: "DOU",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	popplio: {
 		tier: "LC",
@@ -4355,7 +4355,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	primarina: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "14",
+		natDexTier: "13",
 	},
 	pikipek: {
 		tier: "LC",
@@ -4390,7 +4390,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	vikavolt: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "5",
 	},
 	vikavolttotem: {
 		isNonstandard: "Past",
@@ -4402,12 +4402,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	crabominable: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	crabominablemega: {
 		isNonstandard: "Future",
 		tier: "OU",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	oricorio: {
 		tier: "ZUBL",
@@ -4436,7 +4436,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	ribombee: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "7",
 	},
 	ribombeetotem: {
 		isNonstandard: "Past",
@@ -4461,7 +4461,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	lycanrocdusk: {
 		tier: "NUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "12",
+		natDexTier: "11",
 	},
 	wishiwashi: {
 		isNonstandard: "Past",
@@ -4478,7 +4478,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	toxapex: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "9",
 	},
 	mudbray: {
 		tier: "LC",
@@ -4494,7 +4494,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	araquanid: {
 		tier: "NU",
 		doublesTier: "DUU",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	araquanidtotem: {
 		isNonstandard: "Past",
@@ -4528,7 +4528,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	salazzle: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	salazzletotem: {
 		isNonstandard: "Past",
@@ -4607,102 +4607,102 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	silvally: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "10",
 	},
 	silvallybug: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallydark: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallydragon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyelectric: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyfairy: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyfighting: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyfire: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyflying: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyghost: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallygrass: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyground: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyice: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallypoison: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallypsychic: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallyrock: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallysteel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	silvallywater: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	minior: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "4",
 	},
 	komala: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	turtonator: {
 		isNonstandard: "Past",
@@ -4749,7 +4749,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	dhelmise: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "7",
 	},
 	jangmoo: {
 		tier: "LC",
@@ -4822,7 +4822,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	xurkitree: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	celesteela: {
 		isNonstandard: "Past",
@@ -4934,7 +4934,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	rillaboom: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "15",
+		natDexTier: "14",
 	},
 	rillaboomgmax: {
 		isNonstandard: "Past",
@@ -4950,7 +4950,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cinderace: {
 		tier: "OU",
 		doublesTier: "(DUU)",
-		natDexTier: "19",
+		natDexTier: "18",
 	},
 	cinderacegmax: {
 		isNonstandard: "Past",
@@ -5088,7 +5088,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	flapple: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	flapplegmax: {
 		isNonstandard: "Past",
@@ -5105,7 +5105,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	dipplin: {
 		tier: "NFE",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	silicobra: {
 		tier: "LC",
@@ -5130,7 +5130,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	barraskewda: {
 		tier: "RU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "5",
 	},
 	toxel: {
 		tier: "LC",
@@ -5170,7 +5170,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	grapploct: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "7",
 	},
 	sinistea: {
 		tier: "LC",
@@ -5207,7 +5207,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	grimmsnarl: {
 		tier: "PU",
 		doublesTier: "DOU",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	grimmsnarlgmax: {
 		isNonstandard: "Past",
@@ -5219,7 +5219,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	alcremie: {
 		tier: "ZUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "3",
 	},
 	alcremiegmax: {
 		isNonstandard: "Past",
@@ -5233,12 +5233,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	falinksmega: {
 		isNonstandard: "Future",
 		tier: "Illegal",
-		natDexTier: "6",
+		natDexTier: "8",
 	},
 	pincurchin: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "4",
 	},
 	snom: {
 		tier: "LC",
@@ -5246,7 +5246,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	frosmoth: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "2",
+		natDexTier: "3",
 	},
 	stonjourner: {
 		tier: "ZU",
@@ -5271,7 +5271,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	morpeko: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "3",
+		natDexTier: "2",
 	},
 	cufant: {
 		tier: "LC",
@@ -5279,7 +5279,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	copperajah: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "5",
 	},
 	copperajahgmax: {
 		isNonstandard: "Past",
@@ -5288,7 +5288,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	dracozolt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "10",
+		natDexTier: "8",
 	},
 	arctozolt: {
 		isNonstandard: "Past",
@@ -5384,12 +5384,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	regieleki: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	regidrago: {
 		tier: "NUBL",
 		doublesTier: "DOU",
-		natDexTier: "9",
+		natDexTier: "8",
 	},
 	glastrier: {
 		tier: "ZUBL",
@@ -5448,7 +5448,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	skeledirge: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	quaxly: {
 		tier: "LC",
@@ -5460,7 +5460,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	quaquaval: {
 		tier: "UUBL",
 		doublesTier: "(DUU)",
-		natDexTier: "15",
+		natDexTier: "14",
 	},
 	lechonk: {
 		tier: "LC",
@@ -5490,7 +5490,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	lokix: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "10",
 	},
 	rellor: {
 		tier: "LC",
@@ -5507,7 +5507,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	houndstone: {
 		tier: "NU",
 		doublesTier: "DUU",
-		natDexTier: "4",
+		natDexTier: "5",
 	},
 	flittle: {
 		tier: "NFE",
@@ -5515,7 +5515,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	espathra: {
 		tier: "Uber",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	wiglett: {
 		tier: "LC",
@@ -5528,7 +5528,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	dondozo: {
 		tier: "OU",
 		doublesTier: "(DUU)",
-		natDexTier: "10",
+		natDexTier: "9",
 	},
 	veluza: {
 		tier: "ZU",
@@ -5553,7 +5553,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	arboliva: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "6",
+		natDexTier: "4",
 	},
 	capsakid: {
 		tier: "LC",
@@ -5587,7 +5587,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	orthworm: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "5",
+		natDexTier: "6",
 	},
 	tandemaus: {
 		tier: "LC",
@@ -5595,7 +5595,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	maushold: {
 		tier: "RU",
 		doublesTier: "DUU",
-		natDexTier: "7",
+		natDexTier: "8",
 	},
 	cetoddle: {
 		tier: "LC",
@@ -5624,22 +5624,22 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	tatsugiri: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	tatsugiricurlymega: {
 		isNonstandard: "Future",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "12",
 	},
 	tatsugiridroopymega: {
 		isNonstandard: "Future",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "12",
 	},
 	tatsugiristretchymega: {
 		isNonstandard: "Future",
 		tier: "Illegal",
-		natDexTier: "3",
+		natDexTier: "12",
 	},
 	cyclizar: {
 		tier: "RU",
@@ -5655,7 +5655,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	pawmot: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "10",
 	},
 	wattrel: {
 		tier: "LC",
@@ -5668,7 +5668,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	bombirdier: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "4",
+		natDexTier: "3",
 	},
 	squawkabilly: {
 		tier: "ZU",
@@ -5678,7 +5678,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	flamigo: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	klawf: {
 		tier: "ZU",
@@ -5709,7 +5709,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	glimmoramega: {
 		isNonstandard: "Future",
 		tier: "Illegal",
-		natDexTier: "12",
+		natDexTier: "13",
 	},
 	shroodle: {
 		tier: "LC",
@@ -5769,7 +5769,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	sandyshocks: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "11",
+		natDexTier: "10",
 	},
 	screamtail: {
 		tier: "NU",
@@ -5839,7 +5839,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	wochien: {
 		tier: "PU",
 		doublesTier: "(DUU)",
-		natDexTier: "7",
+		natDexTier: "6",
 	},
 	chiyu: {
 		tier: "Uber",
@@ -5874,7 +5874,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	armarouge: {
 		tier: "RUBL",
 		doublesTier: "DUU",
-		natDexTier: "8",
+		natDexTier: "7",
 	},
 	ceruledge: {
 		tier: "OU",
@@ -5898,7 +5898,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	clodsire: {
 		tier: "UU",
 		doublesTier: "(DUU)",
-		natDexTier: "9",
+		natDexTier: "10",
 	},
 	annihilape: {
 		tier: "Uber",
@@ -5908,7 +5908,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	walkingwake: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "15",
+		natDexTier: "16",
 	},
 	ironleaves: {
 		tier: "RUBL",
@@ -5961,7 +5961,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	archaludon: {
 		tier: "Uber",
 		doublesTier: "DUber",
-		natDexTier: "14",
+		natDexTier: "15",
 	},
 	hydrapple: {
 		tier: "UU",
@@ -6001,7 +6001,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	pecharunt: {
 		tier: "OU",
 		doublesTier: "(DUU)",
-		natDexTier: "14",
+		natDexTier: "15",
 	},
 	missingno: {
 		isNonstandard: "Custom",
